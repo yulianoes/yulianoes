@@ -1,134 +1,76 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:7c3aed&height=200&section=header&text=Yuliano%20Eus%C3%A9bio%20Silva&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20de%20Software%20%C2%B7%20Programador%20de%20Sistemas&descAlignY=58&descSize=18" width="100%" alt="Yuliano Eusébio Silva" />
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7C3AED&center=true&vCenter=true&width=620&lines=Construindo+sistemas+robustos+que+resolvem+problemas+reais;Java+%C2%B7+Spring+Boot+%C2%B7+Laravel+%C2%B7+Flutter;Sistemas+acad%C3%A9micos%2C+de+prote%C3%A7%C3%A3o+social+e+pagamentos" alt="Typing SVG" /></a>
-
-<p>
-  <a href="https://www.linkedin.com/in/yuliano-silva-199b3434a"><img src="https://img.shields.io/badge/LinkedIn-Yuliano%20Silva-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Luanda-Angola-7C3AED?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Luanda, Angola" />
-  <img src="https://img.shields.io/badge/Dispon%C3%ADvel-para%20projectos-16A34A?style=for-the-badge" alt="Disponível para projectos" />
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Yuliano Eusébio Silva — Desenvolvedor de Software e Programador de Sistemas" />
 </p>
 
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/yuliano-silva-199b3434a"><img src="https://img.shields.io/badge/LinkedIn-Yuliano%20Silva-0A84FF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1C1C1E" alt="LinkedIn" /></a>
+</p>
 
----
+<br/>
 
-## 👨🏽‍💻 Sobre mim
+## Sobre mim
 
-Sou **desenvolvedor de software e programador de sistemas** em Angola, licenciado em **Ciência da Computação** pelo Instituto Superior Politécnico do Moxico. Há mais de 4 anos que construo sistemas que funcionam no dia a dia de instituições reais: gestão académica, protecção social, pagamentos e aplicações móveis.
+Desenvolvedor de software e programador de sistemas em Luanda, licenciado em **Ciência da Computação** pela **Universidade José Eduardo dos Santos**. Há mais de 4 anos que construo sistemas usados todos os dias por instituições reais: facturação, gestão académica, protecção social, pagamentos, saúde e aplicações móveis para trabalho de campo.
 
-- 🏢 **Assistente de Sistemas** no **FAS – Instituto de Desenvolvimento Local** (desde 2025)
-- 🎓 Criador do **SIGA**, o sistema de gestão académica em produção no ISPM
-- 🧩 Gosto de arquitectura limpa, APIs bem desenhadas e código fácil de manter
-- 📚 Também dou formação em programação e participei no concurso **AOCPC** (2022 e 2023)
+Hoje sou **Assistente de Sistemas no FAS – Instituto de Desenvolvimento Local**, onde trabalho no ecossistema SIIPS e nas aplicações de apoio ao Programa Kwenda. Gosto de arquitectura limpa, APIs bem desenhadas e software fácil de manter.
 
----
+<br/>
 
-## 🚀 Projectos em destaque
+## Projectos
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 SIGA — Gestão Académica</h3>
-      <p>Sistema de gestão académica universitária em produção no <b>Instituto Superior Politécnico do Moxico</b>: candidaturas e admissão, matrículas e reconfirmações, pautas e actas, propinas com referências RUPE, declarações e fichas académicas em PDF, e portais para estudantes, candidatos e professores.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🏫 Isarc School</h3>
-      <p>Plataforma de gestão escolar para o ensino não superior, preparada para <b>várias escolas na mesma instalação</b> (multi-tenant), com gestão de escolas, utilizadores e dados escolares.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-        <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
-        <img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square&logo=flyway&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤝 SIIPS — FAS</h3>
-      <p>Contribuo para o <b>Sistema Integrado de Informação sobre a Protecção Social</b> do FAS, nomeadamente o <b>módulo de actualização</b> dos beneficiários do Programa Kwenda, pensado para trabalho de campo <b>offline</b>, com exportação e importação de dados entre equipas.</p>
-      <p>
-        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💳 Pagamentos e mobile — FAS</h3>
-      <p>Sistemas de <b>pagamento</b> e aplicações <b>móveis</b> de apoio às operações do FAS, com APIs REST seguras, autenticação por token e ambientes em contentores.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3>🤖 Bot de WhatsApp com IA</h3>
-      <p>Bot de WhatsApp com <b>Google Gemini</b> que responde às mensagens no estilo do próprio utilizador.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-        <img src="https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
-        <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/facturacao.svg" width="49%" alt="EucySoftware — Facturação e gestão comercial" />
+  <img src="assets/siga.svg" width="49%" alt="SIGA — Gestão académica universitária" />
+</p>
+<p align="center">
+  <img src="assets/siips.svg" width="49%" alt="SIIPS v2 — Protecção social, FAS" />
+  <img src="assets/mobile.svg" width="49%" alt="Apps de campo — Mobile, FAS" />
+</p>
+<p align="center">
+  <img src="assets/plataformas.svg" width="49%" alt="Plataformas internas — FAS" />
+  <img src="assets/hgm.svg" width="49%" alt="HGM — Triagem e agendamento hospitalar" />
+</p>
+<p align="center">
+  <img src="assets/isarc.svg" width="49%" alt="Isarc School — Gestão escolar" />
+  <img src="assets/bot.svg" width="49%" alt="Bot de WhatsApp com IA" />
+</p>
 
----
+<sub>Os repositórios destes projectos são privados (código de clientes e instituições).</sub>
 
-## 🛠️ Tecnologias
+<br/>
 
-<div align="center">
+## Tecnologias
 
-**Back-end**<br/>
-<img src="https://skillicons.dev/icons?i=java,spring,php,laravel,nodejs,express,python&theme=dark" alt="Back-end" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,php,laravel,nodejs,python&theme=dark&perline=8" alt="Back-end" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,react,ts,js,html,css,tailwind,bootstrap&theme=dark&perline=9" alt="Front-end e mobile" /><br/><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,redis,docker,linux,git,github&theme=dark&perline=8" alt="Dados e infraestrutura" />
+</p>
 
-**Front-end e mobile**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,flutter,dart&theme=dark" alt="Front-end e mobile" />
+<br/>
 
-**Dados e infraestrutura**<br/>
-<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,docker,linux,git,github&theme=dark" alt="Dados e infraestrutura" />
+## Percurso
 
-</div>
+| | |
+|---|---|
+| **2025 – hoje** | **Assistente de Sistemas (Programador de Sistemas)** · FAS – Instituto de Desenvolvimento Local, Luanda |
+| **2020 – hoje** | **Desenvolvimento de software e formação** · projectos para empresas e instituições em Angola |
+| **2022 – 2023** | **Desenvolvedor de sistemas e manutenção de websites** · LegaftSoft, Luena |
+| **2021 – 2022** | **Técnico de informática** · Lutech Colembi, Luena |
 
----
+## Formação
 
-## 💼 Percurso
+| | |
+|---|---|
+| **Licenciatura em Ciência da Computação** | Universidade José Eduardo dos Santos |
+| **Técnico Médio em Administração Pública** | Instituto Politécnico de Administração e Gestão do Moxico |
+| **Concurso de programação AOCPC** | Participação em 2022 e 2023 |
 
-| Período | Função | Onde |
-|---|---|---|
-| 2025 – hoje | Assistente de Sistemas (Programador de Sistemas) | FAS – Instituto de Desenvolvimento Local, Luanda |
-| 2020 – hoje | Desenvolvimento de software e formação (freelancer) | Angola |
-| 2022 – 2023 | Desenvolvedor de sistemas e manutenção de websites | LegaftSoft, Luena |
-| 2021 – 2022 | Técnico de informática | Lutech Colembi, Luena |
+<br/>
 
----
+## Actividade
 
-## 📊 Actividade no GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=yulianoes&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas" />
-<img height="165" src="https://streak-stats.demolab.com?user=yulianoes&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
-
-</div>
-
----
-
-<div align="center">
-
-### 📫 Vamos conversar?
-
-Projectos, oportunidades ou colaboração: fala comigo no **[LinkedIn](https://www.linkedin.com/in/yuliano-silva-199b3434a)**.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:7c3aed&height=110&section=footer" width="100%" alt="" />
-
-</div>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yulianoes&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=22&bg_color=1C1C1E&title_color=F5F5F7&text_color=AEAEB2&icon_color=0A84FF&locale=pt-br" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://streak-stats.demolab.com?user=yulianoes&hide_border=true&border_radius=22&background=1C1C1E&ring=0A84FF&fire=FF9F0A&currStreakLabel=0A84FF&sideLabels=F5F5F7&currStreakNum=F5F5F7&sideNums=F5F5F7&dates=8E8E93&stroke=3A3A3C&locale=pt_BR" alt="Sequência de contribuições" />
+</p>

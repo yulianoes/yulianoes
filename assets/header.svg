@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="0.55" stop-color="#151a33"/><stop offset="1" stop-color="#241238"/></linearGradient>
+    <radialGradient id="b1" cx="0.85" cy="0.1" r="0.55"><stop offset="0" stop-color="#5e5ce6" stop-opacity="0.55"/><stop offset="1" stop-color="#5e5ce6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b2" cx="0.1" cy="1" r="0.5"><stop offset="0" stop-color="#0a84ff" stop-opacity="0.35"/><stop offset="1" stop-color="#0a84ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c7c7ff"/></linearGradient>
+  </defs>
+  <rect width="880" height="300" rx="32" fill="url(#bg)"/>
+  <rect width="880" height="300" rx="32" fill="url(#b1)"/>
+  <rect width="880" height="300" rx="32" fill="url(#b2)"/>
+  <rect x="0.5" y="0.5" width="879" height="299" rx="32" fill="none" stroke="#ffffff" stroke-opacity="0.10"/>
+  <circle cx="64" cy="58" r="5" fill="#30d158"/>
+  <text x="78" y="63" font-size="13.5" font-weight="600" fill="#a1a1aa">Disponível para novos projectos</text>
+  <text x="56" y="128" font-size="46" font-weight="800" fill="url(#t)" letter-spacing="-1.2">Yuliano Eusébio Silva</text>
+  <text x="56" y="168" font-size="20" font-weight="500" fill="#d4d4d8">Desenvolvedor de Software · Programador de Sistemas</text>
+  <text x="56" y="194" font-size="15" fill="#8e8e93">Luanda, Angola</text>
+  <rect x="56" y="214" width="157" height="32" rx="16" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.16"/><text x="135" y="235" text-anchor="middle" font-size="13.5" font-weight="500" fill="#e5e7eb">Java · Spring Boot</text><rect x="223.20000000000002" y="214" width="120" height="32" rx="16" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.16"/><text x="283" y="235" text-anchor="middle" font-size="13.5" font-weight="500" fill="#e5e7eb">PHP · Laravel</text><rect x="353.4" y="214" width="76" height="32" rx="16" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.16"/><text x="391" y="235" text-anchor="middle" font-size="13.5" font-weight="500" fill="#e5e7eb">Flutter</text><rect x="439.2" y="214" width="157" height="32" rx="16" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.16"/><text x="518" y="235" text-anchor="middle" font-size="13.5" font-weight="500" fill="#e5e7eb">MySQL · PostgreSQL</text><rect x="606.4" y="214" width="68" height="32" rx="16" fill="#ffffff" fill-opacity="0.10" stroke="#ffffff" stroke-opacity="0.16"/><text x="641" y="235" text-anchor="middle" font-size="13.5" font-weight="500" fill="#e5e7eb">Docker</text>
+  
+  <defs><linearGradient id="hic" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#5e5ce6"/><stop offset="1" stop-color="#0a84ff"/></linearGradient></defs>
+  <rect x="704" y="60" width="120" height="120" rx="26.844" fill="url(#hic)"/>
+  <rect x="704" y="60" width="120" height="60.0" rx="26.844" fill="#fff" opacity="0.10"/>
+  <g transform="translate(728.0,84.0) scale(3.0)" fill="none" stroke="#fff"
+     stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 7L3.5 12l5 5M15.5 7l5 5-5 5M13.5 4.5l-3 15"/></g>
+</svg>
