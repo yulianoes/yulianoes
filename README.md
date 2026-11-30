@@ -10,7 +10,7 @@
 
 ## Sobre mim
 
-Desenvolvedor de software e programador de sistemas em Luanda, licenciado em **Ciência da Computação** pela **Universidade José Eduardo dos Santos**. Há mais de 4 anos que construo sistemas usados todos os dias por instituições reais: facturação, gestão académica, protecção social, pagamentos, saúde e aplicações móveis para trabalho de campo.
+Desenvolvedor de software e programador de sistemas em Luanda, licenciado em **Ciência da Computação** pela **Universidade José Eduardo dos Santos**. Há mais de 4 anos que construo sistemas usados todos os dias por instituições reais: facturação, gestão académica, protecção social, pagamentos e aplicações móveis para trabalho de campo.
 
 Hoje sou **Assistente de Sistemas no FAS – Instituto de Desenvolvimento Local**, onde trabalho no ecossistema SIIPS e nas aplicações de apoio ao Programa Kwenda. Gosto de arquitectura limpa, APIs bem desenhadas e software fácil de manter.
 
@@ -28,10 +28,9 @@ Hoje sou **Assistente de Sistemas no FAS – Instituto de Desenvolvimento Local*
 </p>
 <p align="center">
   <img src="assets/plataformas.svg" width="49%" alt="Plataformas internas — FAS" />
-  <img src="assets/hgm.svg" width="49%" alt="HGM — Triagem e agendamento hospitalar" />
+  <img src="assets/isarc.svg" width="49%" alt="Isarc School — Gestão escolar" />
 </p>
 <p align="center">
-  <img src="assets/isarc.svg" width="49%" alt="Isarc School — Gestão escolar" />
   <img src="assets/bot.svg" width="49%" alt="Bot de WhatsApp com IA" />
 </p>
 
@@ -65,12 +64,3 @@ Hoje sou **Assistente de Sistemas no FAS – Instituto de Desenvolvimento Local*
 | **Licenciatura em Ciência da Computação** | Universidade José Eduardo dos Santos |
 | **Técnico Médio em Administração Pública** | Instituto Politécnico de Administração e Gestão do Moxico |
 | **Concurso de programação AOCPC** | Participação em 2022 e 2023 |
-
-<br/>
-
-## Actividade
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=yulianoes&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&border_radius=22&bg_color=1C1C1E&title_color=F5F5F7&text_color=AEAEB2&icon_color=0A84FF&locale=pt-br" alt="Estatísticas do GitHub" />
-  <img height="170" src="https://streak-stats.demolab.com?user=yulianoes&hide_border=true&border_radius=22&background=1C1C1E&ring=0A84FF&fire=FF9F0A&currStreakLabel=0A84FF&sideLabels=F5F5F7&currStreakNum=F5F5F7&sideNums=F5F5F7&dates=8E8E93&stroke=3A3A3C&locale=pt_BR" alt="Sequência de contribuições" />
-</p>
