@@ -10,9 +10,9 @@
 
 ## Sobre mim
 
-Desenvolvedor de software e programador de sistemas em Luanda, licenciado em **Ciência da Computação** pela **Universidade José Eduardo dos Santos**. Há mais de 4 anos que construo sistemas usados todos os dias por instituições reais: facturação, gestão académica, protecção social, pagamentos e aplicações móveis para trabalho de campo.
+Desenvolvedor de software e programador de sistemas em Luanda, licenciado em **Ciência da Computação** pela **Universidade José Eduardo dos Santos**. Há mais de 4 anos que construo sistemas usados todos os dias por instituições reais: facturação, gestão académica, sistemas de informação de protecção social e aplicações móveis para trabalho de campo.
 
-Hoje sou **Assistente de Sistemas no FAS – Instituto de Desenvolvimento Local**, onde trabalho no ecossistema SIIPS e nas aplicações de apoio ao Programa Kwenda. Gosto de arquitectura limpa, APIs bem desenhadas e software fácil de manter.
+Hoje sou **Assistente de Sistemas no FAS – Instituto de Desenvolvimento Local**, onde trabalho em equipa no desenvolvimento e manutenção de sistemas de informação e aplicações móveis. Gosto de arquitectura limpa, APIs bem desenhadas e software fácil de manter.
 
 <br/>
 
@@ -20,21 +20,14 @@ Hoje sou **Assistente de Sistemas no FAS – Instituto de Desenvolvimento Local*
 
 <p align="center">
   <img src="assets/facturacao.svg" width="49%" alt="EucySoftware — Facturação e gestão comercial" />
-  <img src="assets/siga.svg" width="49%" alt="SIGA — Gestão académica universitária" />
+  <img src="assets/siga.svg" width="49%" alt="SIGA — Gestão académica, desenvolvido para o ISPM" />
 </p>
 <p align="center">
-  <img src="assets/siips.svg" width="49%" alt="SIIPS v2 — Protecção social, FAS" />
-  <img src="assets/mobile.svg" width="49%" alt="Apps de campo — Mobile, FAS" />
-</p>
-<p align="center">
-  <img src="assets/plataformas.svg" width="49%" alt="Plataformas internas — FAS" />
   <img src="assets/isarc.svg" width="49%" alt="Isarc School — Gestão escolar" />
-</p>
-<p align="center">
   <img src="assets/bot.svg" width="49%" alt="Bot de WhatsApp com IA" />
 </p>
 
-<sub>Os repositórios destes projectos são privados (código de clientes e instituições).</sub>
+<sub>Os repositórios destes projectos são privados.</sub>
 
 <br/>
 
@@ -52,7 +45,7 @@ Hoje sou **Assistente de Sistemas no FAS – Instituto de Desenvolvimento Local*
 
 | | |
 |---|---|
-| **2025 – hoje** | **Assistente de Sistemas (Programador de Sistemas)** · FAS – Instituto de Desenvolvimento Local, Luanda |
+| **2025 – hoje** | **Assistente de Sistemas (Programador de Sistemas)** · FAS – Instituto de Desenvolvimento Local, Luanda<br/><sub>Desenvolvimento e manutenção de sistemas de informação de protecção social e de aplicações móveis de recolha de dados no terreno, em Laravel e Flutter.</sub> |
 | **2020 – hoje** | **Desenvolvimento de software e formação** · projectos para empresas e instituições em Angola |
 | **2022 – 2023** | **Desenvolvedor de sistemas e manutenção de websites** · LegaftSoft, Luena |
 | **2021 – 2022** | **Técnico de informática** · Lutech Colembi, Luena |
