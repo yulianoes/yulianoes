@@ -56,4 +56,4 @@ Hoje sou **Assistente de Sistemas no FAS – Instituto de Desenvolvimento Local*
 |---|---|
 | **Licenciatura em Ciência da Computação** | Universidade José Eduardo dos Santos |
 | **Técnico Médio em Administração Pública** | Instituto Politécnico de Administração e Gestão do Moxico |
-| **Concurso de programação AOCPC** | Participação em 2022 e 2023 |
+| **Concurso de programação AOCPC** | Participação em 2022, 2023 e 2024 |
