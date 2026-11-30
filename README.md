@@ -34,7 +34,7 @@ Hoje sou **Assistente de Sistemas no FAS – Instituto de Desenvolvimento Local*
 ## Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,php,laravel,flutter,react,ts,postgres,mysql,docker&theme=dark" alt="Java, Spring Boot, PHP, Laravel, Flutter, React, TypeScript, PostgreSQL, MySQL, Docker" />
+  <img src="https://skillicons.dev/icons?i=java,spring,php,laravel,python,flutter,react,ts,postgres,mysql,docker&theme=dark" alt="Java, Spring Boot, PHP, Laravel, Python, Flutter, React, TypeScript, PostgreSQL, MySQL, Docker" />
 </p>
 
 <br/>
