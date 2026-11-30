@@ -12,7 +12,7 @@
 
 Desenvolvedor de software e programador de sistemas em Luanda, licenciado em **Ciência da Computação** pela **Universidade José Eduardo dos Santos**. Há mais de 4 anos que construo sistemas usados todos os dias por instituições reais: facturação, gestão académica, sistemas de informação de protecção social e aplicações móveis para trabalho de campo.
 
-Hoje sou **Assistente de Sistemas no FAS – Instituto de Desenvolvimento Local**, onde trabalho em equipa no desenvolvimento e manutenção de sistemas de informação e aplicações móveis. Gosto de arquitectura limpa, APIs bem desenhadas e software fácil de manter.
+Hoje sou **Assistente de Desenvolvimento de Sistemas no FAS – Instituto de Desenvolvimento Local**, onde trabalho em equipa no desenvolvimento e manutenção de sistemas de informação e aplicações móveis. Gosto de arquitectura limpa, APIs bem desenhadas e software fácil de manter.
 
 <br/>
 
@@ -43,7 +43,7 @@ Hoje sou **Assistente de Sistemas no FAS – Instituto de Desenvolvimento Local*
 
 | | |
 |---|---|
-| **2025 – hoje** | **Assistente de Sistemas (Programador de Sistemas)** · FAS – Instituto de Desenvolvimento Local, Luanda<br/><sub>Desenvolvimento e manutenção de sistemas de informação de protecção social e de aplicações móveis de recolha de dados no terreno, em Laravel e Flutter.</sub> |
+| **2025 – hoje** | **Assistente de Desenvolvimento de Sistemas** · FAS – Instituto de Desenvolvimento Local, Luanda<br/><sub>Desenvolvimento e manutenção de sistemas de informação de protecção social e de aplicações móveis de recolha de dados no terreno, em Laravel e Flutter.</sub> |
 | **2020 – hoje** | **Desenvolvimento de software e formação** · projectos para empresas e instituições em Angola |
 | **2022 – 2023** | **Desenvolvedor de sistemas e manutenção de websites** · LegaftSoft, Luena |
 | **2021 – 2022** | **Técnico de informática** · Lutech Colembi, Luena |
